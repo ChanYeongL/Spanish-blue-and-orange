@@ -1,0 +1,60 @@
+{
+  "name": "spanish-night-theme",
+  "displayName": "Spanish Night & Day",
+  "description": "Black/white + Spanish blue themes (dark & light) with Spanish orange accents, plus flat file icons.",
+  "version": "1.2.0",
+  "publisher": "chanyeongl",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "dark",
+    "light",
+    "black",
+    "blue",
+    "orange",
+    "spanish",
+    "icon theme",
+    "fortran",
+    "scientific",
+    "plasma"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ChanYeongL/Spanish-blue-and-orange.git"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Spanish Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/spanish-night-color-theme.json"
+      },
+      {
+        "label": "Spanish Day",
+        "uiTheme": "vs",
+        "path": "./themes/spanish-day-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "spanish-icons",
+        "label": "Spanish Icons",
+        "path": "./icons/spanish-icons.json"
+      }
+    ]
+  },
+  "icon": "images/icon-republic.png",
+  "galleryBanner": {
+    "color": "#0B0C0E",
+    "theme": "dark"
+  },
+  "homepage": "https://github.com/ChanYeongL/Spanish-blue-and-orange#readme",
+  "bugs": {
+    "url": "https://github.com/ChanYeongL/Spanish-blue-and-orange/issues"
+  }
+}

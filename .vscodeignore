@@ -1,0 +1,7 @@
+build*.py
+ports/**
+images/**
+!images/icon-republic.png
+*.vsix
+__pycache__/**
+.gitignore

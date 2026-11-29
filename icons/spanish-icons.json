@@ -1,0 +1,661 @@
+{
+  "iconDefinitions": {
+    "c": {
+      "iconPath": "./dark/c.svg"
+    },
+    "cpp": {
+      "iconPath": "./dark/cpp.svg"
+    },
+    "h": {
+      "iconPath": "./dark/h.svg"
+    },
+    "python": {
+      "iconPath": "./dark/python.svg"
+    },
+    "r": {
+      "iconPath": "./dark/r.svg"
+    },
+    "fortran": {
+      "iconPath": "./dark/fortran.svg"
+    },
+    "notebook": {
+      "iconPath": "./dark/notebook.svg"
+    },
+    "yaml": {
+      "iconPath": "./dark/yaml.svg"
+    },
+    "netcdf": {
+      "iconPath": "./dark/netcdf.svg"
+    },
+    "table": {
+      "iconPath": "./dark/table.svg"
+    },
+    "json": {
+      "iconPath": "./dark/json.svg"
+    },
+    "markdown": {
+      "iconPath": "./dark/markdown.svg"
+    },
+    "shell": {
+      "iconPath": "./dark/shell.svg"
+    },
+    "file": {
+      "iconPath": "./dark/file.svg"
+    },
+    "folder": {
+      "iconPath": "./dark/folder.svg"
+    },
+    "folder_open": {
+      "iconPath": "./dark/folder_open.svg"
+    },
+    "hwp": {
+      "iconPath": "./dark/hwp.svg"
+    },
+    "word": {
+      "iconPath": "./dark/word.svg"
+    },
+    "pdf": {
+      "iconPath": "./dark/pdf.svg"
+    },
+    "text": {
+      "iconPath": "./dark/text.svg"
+    },
+    "log": {
+      "iconPath": "./dark/log.svg"
+    },
+    "data": {
+      "iconPath": "./dark/data.svg"
+    },
+    "slides": {
+      "iconPath": "./dark/slides.svg"
+    },
+    "sheet": {
+      "iconPath": "./dark/sheet.svg"
+    },
+    "tex": {
+      "iconPath": "./dark/tex.svg"
+    },
+    "image": {
+      "iconPath": "./dark/image.svg"
+    },
+    "archive": {
+      "iconPath": "./dark/archive.svg"
+    },
+    "hdf5": {
+      "iconPath": "./dark/hdf5.svg"
+    },
+    "matdata": {
+      "iconPath": "./dark/matdata.svg"
+    },
+    "matlab": {
+      "iconPath": "./dark/matlab.svg"
+    },
+    "eqdsk": {
+      "iconPath": "./dark/eqdsk.svg"
+    },
+    "b2": {
+      "iconPath": "./dark/b2.svg"
+    },
+    "eirene": {
+      "iconPath": "./dark/eirene.svg"
+    },
+    "config": {
+      "iconPath": "./dark/config.svg"
+    },
+    "make": {
+      "iconPath": "./dark/make.svg"
+    },
+    "job": {
+      "iconPath": "./dark/job.svg"
+    },
+    "c_light": {
+      "iconPath": "./light/c.svg"
+    },
+    "cpp_light": {
+      "iconPath": "./light/cpp.svg"
+    },
+    "h_light": {
+      "iconPath": "./light/h.svg"
+    },
+    "python_light": {
+      "iconPath": "./light/python.svg"
+    },
+    "r_light": {
+      "iconPath": "./light/r.svg"
+    },
+    "fortran_light": {
+      "iconPath": "./light/fortran.svg"
+    },
+    "notebook_light": {
+      "iconPath": "./light/notebook.svg"
+    },
+    "yaml_light": {
+      "iconPath": "./light/yaml.svg"
+    },
+    "netcdf_light": {
+      "iconPath": "./light/netcdf.svg"
+    },
+    "table_light": {
+      "iconPath": "./light/table.svg"
+    },
+    "json_light": {
+      "iconPath": "./light/json.svg"
+    },
+    "markdown_light": {
+      "iconPath": "./light/markdown.svg"
+    },
+    "shell_light": {
+      "iconPath": "./light/shell.svg"
+    },
+    "file_light": {
+      "iconPath": "./light/file.svg"
+    },
+    "folder_light": {
+      "iconPath": "./light/folder.svg"
+    },
+    "folder_open_light": {
+      "iconPath": "./light/folder_open.svg"
+    },
+    "hwp_light": {
+      "iconPath": "./light/hwp.svg"
+    },
+    "word_light": {
+      "iconPath": "./light/word.svg"
+    },
+    "pdf_light": {
+      "iconPath": "./light/pdf.svg"
+    },
+    "text_light": {
+      "iconPath": "./light/text.svg"
+    },
+    "log_light": {
+      "iconPath": "./light/log.svg"
+    },
+    "data_light": {
+      "iconPath": "./light/data.svg"
+    },
+    "slides_light": {
+      "iconPath": "./light/slides.svg"
+    },
+    "sheet_light": {
+      "iconPath": "./light/sheet.svg"
+    },
+    "tex_light": {
+      "iconPath": "./light/tex.svg"
+    },
+    "image_light": {
+      "iconPath": "./light/image.svg"
+    },
+    "archive_light": {
+      "iconPath": "./light/archive.svg"
+    },
+    "hdf5_light": {
+      "iconPath": "./light/hdf5.svg"
+    },
+    "matdata_light": {
+      "iconPath": "./light/matdata.svg"
+    },
+    "matlab_light": {
+      "iconPath": "./light/matlab.svg"
+    },
+    "eqdsk_light": {
+      "iconPath": "./light/eqdsk.svg"
+    },
+    "b2_light": {
+      "iconPath": "./light/b2.svg"
+    },
+    "eirene_light": {
+      "iconPath": "./light/eirene.svg"
+    },
+    "config_light": {
+      "iconPath": "./light/config.svg"
+    },
+    "make_light": {
+      "iconPath": "./light/make.svg"
+    },
+    "job_light": {
+      "iconPath": "./light/job.svg"
+    }
+  },
+  "file": "file",
+  "folder": "folder",
+  "folderExpanded": "folder_open",
+  "rootFolder": "folder",
+  "rootFolderExpanded": "folder_open",
+  "fileExtensions": {
+    "c": "c",
+    "cpp": "cpp",
+    "cc": "cpp",
+    "cxx": "cpp",
+    "c++": "cpp",
+    "cu": "cpp",
+    "h": "h",
+    "hpp": "h",
+    "hh": "h",
+    "hxx": "h",
+    "cuh": "h",
+    "py": "python",
+    "pyw": "python",
+    "pyi": "python",
+    "pyx": "python",
+    "pxd": "python",
+    "r": "r",
+    "rmd": "r",
+    "rdata": "r",
+    "rds": "r",
+    "f": "fortran",
+    "for": "fortran",
+    "f77": "fortran",
+    "f90": "fortran",
+    "f95": "fortran",
+    "f03": "fortran",
+    "f08": "fortran",
+    "ftn": "fortran",
+    "fpp": "fortran",
+    "inc": "fortran",
+    "mod": "fortran",
+    "ipynb": "notebook",
+    "yaml": "yaml",
+    "yml": "yaml",
+    "nc": "netcdf",
+    "nc4": "netcdf",
+    "cdf": "netcdf",
+    "netcdf": "netcdf",
+    "csv": "table",
+    "tsv": "table",
+    "json": "json",
+    "jsonc": "json",
+    "md": "markdown",
+    "markdown": "markdown",
+    "sh": "shell",
+    "bash": "shell",
+    "zsh": "shell",
+    "csh": "shell",
+    "tcsh": "shell",
+    "ksh": "shell",
+    "hwp": "hwp",
+    "hwpx": "hwp",
+    "doc": "word",
+    "docx": "word",
+    "odt": "word",
+    "rtf": "word",
+    "pdf": "pdf",
+    "txt": "text",
+    "text": "text",
+    "log": "log",
+    "out": "log",
+    "err": "log",
+    "dat": "data",
+    "asc": "data",
+    "ppt": "slides",
+    "pptx": "slides",
+    "key": "slides",
+    "odp": "slides",
+    "xls": "sheet",
+    "xlsx": "sheet",
+    "xlsm": "sheet",
+    "ods": "sheet",
+    "tex": "tex",
+    "bib": "tex",
+    "sty": "tex",
+    "cls": "tex",
+    "png": "image",
+    "jpg": "image",
+    "jpeg": "image",
+    "gif": "image",
+    "svg": "image",
+    "eps": "image",
+    "tif": "image",
+    "tiff": "image",
+    "bmp": "image",
+    "webp": "image",
+    "zip": "archive",
+    "tar": "archive",
+    "gz": "archive",
+    "tgz": "archive",
+    "bz2": "archive",
+    "xz": "archive",
+    "7z": "archive",
+    "rar": "archive",
+    "h5": "hdf5",
+    "hdf5": "hdf5",
+    "hdf": "hdf5",
+    "he5": "hdf5",
+    "nxs": "hdf5",
+    "mat": "matdata",
+    "npy": "matdata",
+    "npz": "matdata",
+    "pkl": "matdata",
+    "pickle": "matdata",
+    "sav": "matdata",
+    "m": "matlab",
+    "mlx": "matlab",
+    "fig": "matlab",
+    "eqdsk": "eqdsk",
+    "geqdsk": "eqdsk",
+    "gfile": "eqdsk",
+    "parameters": "b2",
+    "ini": "config",
+    "cfg": "config",
+    "conf": "config",
+    "toml": "config",
+    "nml": "config",
+    "namelist": "config",
+    "in": "config",
+    "env": "config",
+    "mk": "make",
+    "cmake": "make",
+    "slurm": "job",
+    "sbatch": "job",
+    "pbs": "job",
+    "job": "job",
+    "lsf": "job"
+  },
+  "fileNames": {
+    ".cshrc": "shell",
+    ".tcshrc": "shell",
+    ".bashrc": "shell",
+    ".zshrc": "shell",
+    ".bash_profile": "shell",
+    ".login": "shell",
+    "b2fstate": "b2",
+    "b2fstati": "b2",
+    "b2fgmtry": "b2",
+    "b2fplasmf": "b2",
+    "b2fparam": "b2",
+    "b2frates": "b2",
+    "b2fpardf": "b2",
+    "b2mn.dat": "b2",
+    "b2ag.dat": "b2",
+    "b2ah.dat": "b2",
+    "b2ai.dat": "b2",
+    "b2mn.prt": "b2",
+    "b2fplasma": "b2",
+    "b2.sputter.parameters": "b2",
+    "b2yt.dat": "b2",
+    "b2tallies.nc": "b2",
+    "b2time.nc": "b2",
+    "b2rad.dat": "b2",
+    "b2ar.dat": "b2",
+    "input.dat": "eirene",
+    "fort.30": "eirene",
+    "fort.31": "eirene",
+    "fort.32": "eirene",
+    "fort.33": "eirene",
+    "fort.34": "eirene",
+    "fort.35": "eirene",
+    "fort.44": "eirene",
+    "fort.46": "eirene",
+    "fort.13": "eirene",
+    "fort.15": "eirene",
+    "fort.21": "eirene",
+    "fort.22": "eirene",
+    "AMJUEL": "eirene",
+    "HYDHEL": "eirene",
+    "H2VIBR": "eirene",
+    "SPUTER": "eirene",
+    "METHANE": "eirene",
+    "PHOTON": "eirene",
+    "eirene.log": "eirene",
+    "Makefile": "make",
+    "makefile": "make",
+    "GNUmakefile": "make",
+    "CMakeLists.txt": "make",
+    "Makefile.local": "make",
+    "config.sh": "make",
+    "run.log": "log"
+  },
+  "languageIds": {
+    "c": "c",
+    "cpp": "cpp",
+    "cuda-cpp": "cpp",
+    "python": "python",
+    "r": "r",
+    "rmd": "r",
+    "fortran": "fortran",
+    "FortranFreeForm": "fortran",
+    "FortranFixedForm": "fortran",
+    "fortran-modern": "fortran",
+    "fortran_free-form": "fortran",
+    "fortran_fixed-form": "fortran",
+    "yaml": "yaml",
+    "json": "json",
+    "jsonc": "json",
+    "markdown": "markdown",
+    "shellscript": "shell",
+    "csh": "shell",
+    "tcsh": "shell",
+    "matlab": "matlab",
+    "latex": "tex",
+    "tex": "tex",
+    "bibtex": "tex",
+    "makefile": "make",
+    "cmake": "make",
+    "ini": "config",
+    "toml": "config",
+    "plaintext": "text",
+    "log": "log"
+  },
+  "light": {
+    "file": "file_light",
+    "folder": "folder_light",
+    "folderExpanded": "folder_open_light",
+    "rootFolder": "folder_light",
+    "rootFolderExpanded": "folder_open_light",
+    "fileExtensions": {
+      "c": "c_light",
+      "cpp": "cpp_light",
+      "cc": "cpp_light",
+      "cxx": "cpp_light",
+      "c++": "cpp_light",
+      "cu": "cpp_light",
+      "h": "h_light",
+      "hpp": "h_light",
+      "hh": "h_light",
+      "hxx": "h_light",
+      "cuh": "h_light",
+      "py": "python_light",
+      "pyw": "python_light",
+      "pyi": "python_light",
+      "pyx": "python_light",
+      "pxd": "python_light",
+      "r": "r_light",
+      "rmd": "r_light",
+      "rdata": "r_light",
+      "rds": "r_light",
+      "f": "fortran_light",
+      "for": "fortran_light",
+      "f77": "fortran_light",
+      "f90": "fortran_light",
+      "f95": "fortran_light",
+      "f03": "fortran_light",
+      "f08": "fortran_light",
+      "ftn": "fortran_light",
+      "fpp": "fortran_light",
+      "inc": "fortran_light",
+      "mod": "fortran_light",
+      "ipynb": "notebook_light",
+      "yaml": "yaml_light",
+      "yml": "yaml_light",
+      "nc": "netcdf_light",
+      "nc4": "netcdf_light",
+      "cdf": "netcdf_light",
+      "netcdf": "netcdf_light",
+      "csv": "table_light",
+      "tsv": "table_light",
+      "json": "json_light",
+      "jsonc": "json_light",
+      "md": "markdown_light",
+      "markdown": "markdown_light",
+      "sh": "shell_light",
+      "bash": "shell_light",
+      "zsh": "shell_light",
+      "csh": "shell_light",
+      "tcsh": "shell_light",
+      "ksh": "shell_light",
+      "hwp": "hwp_light",
+      "hwpx": "hwp_light",
+      "doc": "word_light",
+      "docx": "word_light",
+      "odt": "word_light",
+      "rtf": "word_light",
+      "pdf": "pdf_light",
+      "txt": "text_light",
+      "text": "text_light",
+      "log": "log_light",
+      "out": "log_light",
+      "err": "log_light",
+      "dat": "data_light",
+      "asc": "data_light",
+      "ppt": "slides_light",
+      "pptx": "slides_light",
+      "key": "slides_light",
+      "odp": "slides_light",
+      "xls": "sheet_light",
+      "xlsx": "sheet_light",
+      "xlsm": "sheet_light",
+      "ods": "sheet_light",
+      "tex": "tex_light",
+      "bib": "tex_light",
+      "sty": "tex_light",
+      "cls": "tex_light",
+      "png": "image_light",
+      "jpg": "image_light",
+      "jpeg": "image_light",
+      "gif": "image_light",
+      "svg": "image_light",
+      "eps": "image_light",
+      "tif": "image_light",
+      "tiff": "image_light",
+      "bmp": "image_light",
+      "webp": "image_light",
+      "zip": "archive_light",
+      "tar": "archive_light",
+      "gz": "archive_light",
+      "tgz": "archive_light",
+      "bz2": "archive_light",
+      "xz": "archive_light",
+      "7z": "archive_light",
+      "rar": "archive_light",
+      "h5": "hdf5_light",
+      "hdf5": "hdf5_light",
+      "hdf": "hdf5_light",
+      "he5": "hdf5_light",
+      "nxs": "hdf5_light",
+      "mat": "matdata_light",
+      "npy": "matdata_light",
+      "npz": "matdata_light",
+      "pkl": "matdata_light",
+      "pickle": "matdata_light",
+      "sav": "matdata_light",
+      "m": "matlab_light",
+      "mlx": "matlab_light",
+      "fig": "matlab_light",
+      "eqdsk": "eqdsk_light",
+      "geqdsk": "eqdsk_light",
+      "gfile": "eqdsk_light",
+      "parameters": "b2_light",
+      "ini": "config_light",
+      "cfg": "config_light",
+      "conf": "config_light",
+      "toml": "config_light",
+      "nml": "config_light",
+      "namelist": "config_light",
+      "in": "config_light",
+      "env": "config_light",
+      "mk": "make_light",
+      "cmake": "make_light",
+      "slurm": "job_light",
+      "sbatch": "job_light",
+      "pbs": "job_light",
+      "job": "job_light",
+      "lsf": "job_light"
+    },
+    "fileNames": {
+      ".cshrc": "shell_light",
+      ".tcshrc": "shell_light",
+      ".bashrc": "shell_light",
+      ".zshrc": "shell_light",
+      ".bash_profile": "shell_light",
+      ".login": "shell_light",
+      "b2fstate": "b2_light",
+      "b2fstati": "b2_light",
+      "b2fgmtry": "b2_light",
+      "b2fplasmf": "b2_light",
+      "b2fparam": "b2_light",
+      "b2frates": "b2_light",
+      "b2fpardf": "b2_light",
+      "b2mn.dat": "b2_light",
+      "b2ag.dat": "b2_light",
+      "b2ah.dat": "b2_light",
+      "b2ai.dat": "b2_light",
+      "b2mn.prt": "b2_light",
+      "b2fplasma": "b2_light",
+      "b2.sputter.parameters": "b2_light",
+      "b2yt.dat": "b2_light",
+      "b2tallies.nc": "b2_light",
+      "b2time.nc": "b2_light",
+      "b2rad.dat": "b2_light",
+      "b2ar.dat": "b2_light",
+      "input.dat": "eirene_light",
+      "fort.30": "eirene_light",
+      "fort.31": "eirene_light",
+      "fort.32": "eirene_light",
+      "fort.33": "eirene_light",
+      "fort.34": "eirene_light",
+      "fort.35": "eirene_light",
+      "fort.44": "eirene_light",
+      "fort.46": "eirene_light",
+      "fort.13": "eirene_light",
+      "fort.15": "eirene_light",
+      "fort.21": "eirene_light",
+      "fort.22": "eirene_light",
+      "AMJUEL": "eirene_light",
+      "HYDHEL": "eirene_light",
+      "H2VIBR": "eirene_light",
+      "SPUTER": "eirene_light",
+      "METHANE": "eirene_light",
+      "PHOTON": "eirene_light",
+      "eirene.log": "eirene_light",
+      "Makefile": "make_light",
+      "makefile": "make_light",
+      "GNUmakefile": "make_light",
+      "CMakeLists.txt": "make_light",
+      "Makefile.local": "make_light",
+      "config.sh": "make_light",
+      "run.log": "log_light"
+    },
+    "languageIds": {
+      "c": "c_light",
+      "cpp": "cpp_light",
+      "cuda-cpp": "cpp_light",
+      "python": "python_light",
+      "r": "r_light",
+      "rmd": "r_light",
+      "fortran": "fortran_light",
+      "FortranFreeForm": "fortran_light",
+      "FortranFixedForm": "fortran_light",
+      "fortran-modern": "fortran_light",
+      "fortran_free-form": "fortran_light",
+      "fortran_fixed-form": "fortran_light",
+      "yaml": "yaml_light",
+      "json": "json_light",
+      "jsonc": "json_light",
+      "markdown": "markdown_light",
+      "shellscript": "shell_light",
+      "csh": "shell_light",
+      "tcsh": "shell_light",
+      "matlab": "matlab_light",
+      "latex": "tex_light",
+      "tex": "tex_light",
+      "bibtex": "tex_light",
+      "makefile": "make_light",
+      "cmake": "make_light",
+      "ini": "config_light",
+      "toml": "config_light",
+      "plaintext": "text_light",
+      "log": "log_light"
+    }
+  },
+  "hidesExplorerArrows": false
+}
