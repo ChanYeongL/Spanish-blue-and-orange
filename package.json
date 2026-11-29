@@ -3,7 +3,7 @@
   "displayName": "Spanish Night & Day",
   "description": "Black/white + Spanish blue themes (dark & light) with Spanish orange accents, plus flat file icons.",
   "version": "1.2.0",
-  "publisher": "chanyeongl",
+  "publisher": "chanyeonglee",
   "license": "MIT",
   "engines": {
     "vscode": "^1.70.0"
