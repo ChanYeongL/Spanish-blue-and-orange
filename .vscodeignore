@@ -5,3 +5,5 @@ images/**
 *.vsix
 __pycache__/**
 .gitignore
+spanish-icons/**
+icons/**

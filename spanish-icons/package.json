@@ -1,0 +1,46 @@
+{
+  "publisher": "chanyeonglee",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ChanYeongL/Spanish-blue-and-orange.git"
+  },
+  "homepage": "https://github.com/ChanYeongL/Spanish-blue-and-orange#readme",
+  "bugs": {
+    "url": "https://github.com/ChanYeongL/Spanish-blue-and-orange/issues"
+  },
+  "galleryBanner": {
+    "color": "#0B0C0E",
+    "theme": "dark"
+  },
+  "name": "spanish-icons",
+  "displayName": "Spanish Icons",
+  "version": "1.0.0",
+  "description": "Flat, outline-free file icons in Spanish blue and orange for scientific computing: Fortran, Python, netCDF, HDF5, SOLPS-ITER, HWP and more.",
+  "icon": "images/icon.png",
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "icons",
+    "file icons",
+    "flat",
+    "fortran",
+    "netcdf",
+    "solps",
+    "scientific",
+    "spanish"
+  ],
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "spanish-icons",
+        "label": "Spanish Icons",
+        "path": "./icons/spanish-icons.json"
+      }
+    ]
+  }
+}

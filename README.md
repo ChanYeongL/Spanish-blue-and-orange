@@ -1,8 +1,9 @@
 # Spanish Night & Day
 
 A black · Spanish blue · white color theme for VS Code, with Spanish orange accents,
-in a dark (**Spanish Night**) and a light (**Spanish Day**) version, plus a flat file icon set
-(**Spanish Icons**) tuned for scientific computing and plasma-physics workflows.
+in a dark (**Spanish Night**) and a light (**Spanish Day**) version.
+The matching flat file icons are a separate extension:
+[Spanish Icons](https://marketplace.visualstudio.com/items?itemName=chanyeonglee.spanish-icons).
 
 ![Spanish Night](images/screenshot-dark.png)
 ![Spanish Day](images/screenshot-light.png)
@@ -18,9 +19,11 @@ in a dark (**Spanish Night**) and a light (**Spanish Day**) version, plus a flat
 | Functions | `#FFFFFF` bold | `#000000` bold |
 | Background | `#0B0C0E` | `#FFFFFF` |
 
-## File icons
+## File icons (Spanish Icons extension)
 
-Flat icons with no outlines, in dark and light variants that switch with the theme. They cover:
+![Icons](images/icon-preview.png)
+
+The companion extension's icons cover:
 
 - **Code:** Python, C, C++, headers, R, Fortran (`.f`, `.F90`, `.mod`, ...), MATLAB, shell / tcsh, SLURM / PBS job scripts, Makefile / CMake
 - **Data:** Jupyter notebooks, netCDF, HDF5, `.mat` / `.npy` / `.pkl`, `.dat`, CSV, YAML, JSON, Fortran namelists / ini / toml, gEQDSK
@@ -30,7 +33,8 @@ Flat icons with no outlines, in dark and light variants that switch with the the
 ## Usage
 
 - **Color theme:** `Ctrl/Cmd+K Ctrl/Cmd+T` → **Spanish Night** or **Spanish Day**
-- **File icons:** Command Palette → *Preferences: File Icon Theme* → **Spanish Icons**
+- **File icons:** install **Spanish Icons**, then Command Palette → *Preferences: File Icon Theme* → **Spanish Icons**
+- **Hermes Agent Desktop:** Cmd/Ctrl+K → Change theme → Install theme… → search `Spanish Night`
 
 ## About the icon
 

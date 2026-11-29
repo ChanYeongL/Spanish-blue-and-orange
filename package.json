@@ -1,8 +1,8 @@
 {
   "name": "spanish-night-theme",
   "displayName": "Spanish Night & Day",
-  "description": "Black/white + Spanish blue themes (dark & light) with Spanish orange accents, plus flat file icons.",
-  "version": "1.2.0",
+  "description": "Black, Spanish blue and white color themes in dark (Spanish Night) and light (Spanish Day), with Spanish orange accents.",
+  "version": "1.3.0",
   "publisher": "chanyeonglee",
   "license": "MIT",
   "engines": {
@@ -18,8 +18,6 @@
     "blue",
     "orange",
     "spanish",
-    "icon theme",
-    "fortran",
     "scientific",
     "plasma"
   ],
@@ -38,13 +36,6 @@
         "label": "Spanish Day",
         "uiTheme": "vs",
         "path": "./themes/spanish-day-color-theme.json"
-      }
-    ],
-    "iconThemes": [
-      {
-        "id": "spanish-icons",
-        "label": "Spanish Icons",
-        "path": "./icons/spanish-icons.json"
       }
     ]
   },
