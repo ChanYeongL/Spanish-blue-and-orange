@@ -1,0 +1,207 @@
+# Spanish Night & Day: GNU dircolors database (LS_COLORS)
+# Groups files the same way as the Spanish Icons extension.
+# Mostly ANSI colors, so the iTerm2 / VS Code palettes recolor them for dark and light.
+# Spanish orange (#E86100) is a 24-bit color; it reads well on both backgrounds.
+#
+#   bash/zsh:  eval "$(dircolors -b ~/.spanish.dircolors)"   (macOS: gdircolors + gls)
+#   tcsh/csh:  eval `dircolors -c ~/.spanish.dircolors`
+
+TERM *
+COLORTERM *
+
+# ---- file types ----
+NORMAL 00
+FILE 00
+RESET 0
+DIR 01;34
+LINK 36
+ORPHAN 31;01
+MISSING 31;01
+FIFO 33
+SOCK 35
+BLK 33;01
+CHR 33;01
+SETUID 37;41
+SETGID 30;43
+STICKY_OTHER_WRITABLE 30;42
+OTHER_WRITABLE 34;42
+STICKY 37;44
+EXEC 01;32
+
+# ---- source code: Spanish orange ----
+.py 38;2;232;97;0
+.pyx 38;2;232;97;0
+.pyi 38;2;232;97;0
+.c 38;2;232;97;0
+.cc 38;2;232;97;0
+.cpp 38;2;232;97;0
+.cxx 38;2;232;97;0
+.cu 38;2;232;97;0
+.f 38;2;232;97;0
+.F 38;2;232;97;0
+.for 38;2;232;97;0
+.f77 38;2;232;97;0
+.f90 38;2;232;97;0
+.F90 38;2;232;97;0
+.f95 38;2;232;97;0
+.f03 38;2;232;97;0
+.f08 38;2;232;97;0
+.ftn 38;2;232;97;0
+.fpp 38;2;232;97;0
+.r 38;2;232;97;0
+.R 38;2;232;97;0
+.Rmd 38;2;232;97;0
+.m 38;2;232;97;0
+.jl 38;2;232;97;0
+.js 38;2;232;97;0
+.ts 38;2;232;97;0
+
+# notebooks: bold orange
+.ipynb 01;38;2;232;97;0
+
+# headers / Fortran modules / includes: yellow
+.h 33
+.hh 33
+.hpp 33
+.hxx 33
+.cuh 33
+.mod 33
+.inc 33
+
+# ---- shell and job scripts: green ----
+.sh 32
+.bash 32
+.zsh 32
+.csh 32
+.tcsh 32
+.ksh 32
+.slurm 32
+.sbatch 32
+.pbs 32
+.job 32
+.lsf 32
+*Makefile 32
+*makefile 32
+.mk 32
+.cmake 32
+*CMakeLists.txt 32
+
+# ---- scientific data: cyan (bold = self-describing formats) ----
+.nc 01;36
+.nc4 01;36
+.cdf 01;36
+.h5 01;36
+.hdf5 01;36
+.hdf 01;36
+.he5 01;36
+.mat 36
+.npy 36
+.npz 36
+.pkl 36
+.pickle 36
+.sav 36
+.dat 36
+.asc 36
+.csv 36
+.tsv 36
+.eqdsk 36
+.geqdsk 36
+.gfile 36
+
+# ---- SOLPS-ITER (B2 / EIRENE): bold yellow ----
+*b2fstate 01;33
+*b2fstati 01;33
+*b2fgmtry 01;33
+*b2fplasmf 01;33
+*b2fplasma 01;33
+*b2fparam 01;33
+*b2frates 01;33
+*b2fpardf 01;33
+*b2mn.dat 01;33
+*b2ag.dat 01;33
+*b2ah.dat 01;33
+*b2ai.dat 01;33
+*b2ar.dat 01;33
+*b2rad.dat 01;33
+*b2yt.dat 01;33
+*b2mn.prt 01;33
+.parameters 01;33
+*input.dat 01;33
+*fort.13 01;33
+*fort.15 01;33
+*fort.21 01;33
+*fort.22 01;33
+*fort.30 01;33
+*fort.31 01;33
+*fort.32 01;33
+*fort.33 01;33
+*fort.34 01;33
+*fort.35 01;33
+*fort.44 01;33
+*fort.46 01;33
+
+# ---- config: magenta ----
+.yaml 35
+.yml 35
+.json 35
+.jsonc 35
+.toml 35
+.ini 35
+.cfg 35
+.conf 35
+.nml 35
+.namelist 35
+.env 35
+
+# ---- documents and reports: bright blue ----
+.hwp 94
+.hwpx 94
+.doc 94
+.docx 94
+.odt 94
+.ppt 94
+.pptx 94
+.key 94
+.xls 94
+.xlsx 94
+.pdf 94
+.tex 94
+.bib 94
+.md 94
+.txt 94
+.rst 94
+
+# ---- images: bright magenta ----
+.png 95
+.jpg 95
+.jpeg 95
+.gif 95
+.svg 95
+.eps 95
+.tif 95
+.tiff 95
+.bmp 95
+.webp 95
+.mp4 95
+
+# ---- archives: bold red ----
+.zip 01;31
+.tar 01;31
+.gz 01;31
+.tgz 01;31
+.bz2 01;31
+.xz 01;31
+.7z 01;31
+.rar 01;31
+.zst 01;31
+
+# ---- logs, backups, temporary files: dim ----
+.log 90
+.out 90
+.err 90
+.bak 90
+.old 90
+.orig 90
+.tmp 90
+.swp 90
+*~ 90
